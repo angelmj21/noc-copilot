@@ -1,0 +1,22 @@
+# Containerlab topology definition — Issue #1
+# Nodes: 2 branch routers, 1 hub, 1 datacenter router
+# Fill in FRR-based node configs once containerlab + FRR image are installed.
+name: noc-topology
+topology:
+  nodes:
+    branch-a:
+      kind: linux
+      image: frrouting/frr:latest
+    branch-b:
+      kind: linux
+      image: frrouting/frr:latest
+    hub:
+      kind: linux
+      image: frrouting/frr:latest
+    datacenter:
+      kind: linux
+      image: frrouting/frr:latest
+  links:
+    - endpoints: ["branch-a:eth1", "hub:eth1"]
+    - endpoints: ["branch-b:eth1", "hub:eth2"]
+    - endpoints: ["hub:eth3", "datacenter:eth1"]

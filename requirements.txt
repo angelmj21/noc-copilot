@@ -1,0 +1,17 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+prophet
+sentence-transformers
+chromadb
+streamlit
+pysnmp
+pyshark
+scapy
+llama-cpp-python
+shap
+networkx
+matplotlib
+plotly
+pytest

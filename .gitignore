@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw_telemetry/*.csv
+data/raw_telemetry/*.parquet
+*.gguf
+.env
+.DS_Store
